@@ -1,2 +1,5 @@
 # 2627-POO-Villavicencio-Nancy
-Sistema basico de gestion de restaurante en python (POO)
+
+Portafolio de Programación Orientada a Objetos (POO) en Python correspondiente al curso 2627-POO
+
+Lenguaje Python - Repositorio inicial (las entregas se irán agregando conforme avancen las clases)
